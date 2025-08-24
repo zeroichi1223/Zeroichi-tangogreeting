@@ -1,0 +1,15 @@
+{
+  "name": "コアラ日本語｜あいさつ30",
+  "short_name": "コアラ日本語",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FFF4C8",
+  "theme_color": "#ff8b24",
+  "icons": [
+    {
+      "src": "assets/koala.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
